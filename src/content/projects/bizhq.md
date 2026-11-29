@@ -16,7 +16,7 @@ highlights:
   - { value: '1', label: 'Place to find the caller, replacing a third-party lookup tool' }
   - { value: '3', label: 'Product designers led, working in parallel' }
 cover: ./images/bizhq/hero.webp
-coverAlt: "BizHQ+ open on a laptop in an office, showing a consumer profile for Joe Smith, next to a call-center headset"
+coverAlt: "BizHQ+ open on a laptop in an office, showing a payment search with the filter menu open and a list of payments with status chips, next to a call-center headset"
 coverPosition: center
 ---
 
