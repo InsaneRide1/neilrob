@@ -6,9 +6,9 @@ export const testimonials = [
     role: 'Lead Product Manager, KUBRA',
   },
   {
-    quote: 'Neil is the complete package: from research through high-fidelity visual design.',
-    name: 'Bobby Davis',
-    role: 'Sr. UI Designer, Mayo Clinic',
+    quote: 'Neil led with empathy, coached the designers around him, and brought a plan with every concern.',
+    name: 'Jamel Singleton',
+    role: 'Head of Product Design, KUBRA',
   },
   {
     quote: 'Neil consistently valued user research and made sure his designers kept user needs in mind alongside business requirements. That is exactly the kind of leadership that produces strong, well-rounded work.',
@@ -16,9 +16,9 @@ export const testimonials = [
     role: 'UX Research Team Lead, KUBRA',
   },
   {
-    quote: 'Neil led with empathy, coached the designers around him, and brought a plan with every concern.',
-    name: 'Jamel Singleton',
-    role: 'Head of Product Design, KUBRA',
+    quote: 'Neil is the complete package: from research through high-fidelity visual design.',
+    name: 'Bobby Davis',
+    role: 'Sr. UI Designer, Mayo Clinic',
   },
   {
     quote: 'If you work with Neil, you will always get quality, and fresh, beautiful design.',
@@ -46,13 +46,13 @@ export const testimonials = [
     role: 'Design Operations Specialist, KUBRA',
   },
   {
-    quote: 'Neil is the most talented interactive graphics and web designer I have ever worked with.',
-    name: 'Deloy Hawes',
-    role: 'Owner, Haws Mechanical',
-  },
-  {
     quote: 'Neil knows how to bring out the best in anyone he manages. He listens without judgment and gives constructive feedback that has consistently helped me improve as a designer and a team player.',
     name: 'Maxine Yang',
     role: 'Product Designer, KUBRA',
+  },
+  {
+    quote: 'Neil is the most talented interactive graphics and web designer I have ever worked with.',
+    name: 'Deloy Hawes',
+    role: 'Owner, Haws Mechanical',
   },
 ];
