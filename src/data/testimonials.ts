@@ -21,11 +21,6 @@ export const testimonials = [
     role: 'Sr. UI Designer, Mayo Clinic',
   },
   {
-    quote: 'If you work with Neil, you will always get quality, and fresh, beautiful design.',
-    name: 'Kristen Knight',
-    role: 'VP Global Customer Experience & Loyalty, Nu Skin Enterprises',
-  },
-  {
     quote: 'A fantastic designer with a sharp eye for detail, and an incredible leader. Neil mentored our junior designers, helping them grow while keeping our design standards high.',
     name: 'Akshay Kumbhar',
     role: 'UX Researcher, KUBRA',
@@ -34,11 +29,6 @@ export const testimonials = [
     quote: 'He gave guidance when it was needed but never hovered, and trusted people to follow their instincts. He cared about the people on his team, not just the work, and always kept users at the center.',
     name: 'Hannah Taylor',
     role: 'UX Writer, KUBRA',
-  },
-  {
-    quote: "Neil is one of the most talented artists/web designers I've ever had the pleasure of working with.",
-    name: 'Dan Taggart',
-    role: 'Consultant',
   },
   {
     quote: 'Neil is forward-thinking and always looks for ways to improve, not only himself but also his team, design processes and the products they work on.',
@@ -51,8 +41,18 @@ export const testimonials = [
     role: 'Product Designer, KUBRA',
   },
   {
+    quote: "Neil is one of the most talented artists/web designers I've ever had the pleasure of working with.",
+    name: 'Dan Taggart',
+    role: 'Consultant',
+  },
+  {
     quote: 'Neil is the most talented interactive graphics and web designer I have ever worked with.',
     name: 'Deloy Hawes',
     role: 'Owner, Haws Mechanical',
+  },
+  {
+    quote: 'If you work with Neil, you will always get quality, and fresh, beautiful design.',
+    name: 'Kristen Knight',
+    role: 'VP Global Customer Experience & Loyalty, Nu Skin Enterprises',
   },
 ];
