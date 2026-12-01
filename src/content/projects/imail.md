@@ -166,7 +166,7 @@ The redesign was staged into releasable pieces, in a build order set by the flow
   <figcaption>The working plan as shared with leadership: estimated sprints first, then the unknowns, kept separate and undated.</figcaption>
 </figure>
 
-Before committing any sprints, we settled where the product would sit in the platform, using the navigation study. iMail moved under Manage in BizHQ+, reached through seamless login.
+Before committing any sprints, we settled where the product would sit in the platform. The research showed that iMail's target users, the client teams who set up and manage their own communications, fit best alongside the client management tools inside BizHQ+. So iMail moved under Manage, reached through seamless login.
 
 <figure class="cs-small">
   <a href="/case-studies/imail/platform-menu.webp" class="zoom cs-zoom"><img src="/case-studies/imail/platform-menu.webp" alt="Wireframe of the BizHQ+ platform menu with Service, Manage, Report and Admin, with Manage selected" width="446" height="715" loading="lazy" /></a>
