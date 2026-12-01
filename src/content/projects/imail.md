@@ -70,7 +70,7 @@ The real obstacle was that the scope was too big for anyone to give a reliable r
 
 ## Leading the framing
 
-My first leadership move was refusing to start designing until the problem was defined.
+My first leadership move was making the case to leadership for defining the problem together before design began, so the team would be solving the right one.
 
 <div class="cs-learn cs-four-up cs-wide">
   <div><span>01</span><strong>Reframed the goal.</strong><p>From “improve the interface” to “let clients create their own communications with little or no internal help.” Every later decision had a test to pass.</p></div>
