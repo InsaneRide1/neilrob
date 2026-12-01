@@ -410,3 +410,59 @@ input, select, textarea, [id] { scroll-margin-top: 6rem; }
   .cs-fork4 .cs-fork-paths::before, .cs-fork-join::before { left: 25%; right: 25%; }
 }
 .prose .cs-sketches img { filter: none; }
+
+/* iMail case study */
+@media (min-width: 700px) { .cs-merge3 .cs-merge-in { grid-template-columns: repeat(3, 1fr); } }
+.cs-merge-in > .cs-merge-staff { background: color-mix(in srgb, #b3261e 9%, var(--bg)); outline: 1.5px dashed color-mix(in srgb, #b3261e 45%, transparent); }
+
+.cs-gantt { margin: 2.5rem 0; background: var(--surface); border-radius: 20px; padding: 1.5rem clamp(1rem, 3vw, 2rem) 1.25rem; }
+.cs-gantt-axis { position: relative; height: 1.4rem; margin: 0 0 0.75rem; }
+.cs-gantt-axis span { position: absolute; left: calc(var(--p) * 1%); font-size: 0.78rem; font-weight: 600; color: var(--muted); white-space: nowrap; transform: translateX(-50%); }
+.cs-gantt-axis span:first-child { transform: none; }
+.cs-gantt-axis span:last-child { transform: translateX(-100%); }
+.cs-gantt-axis span::after { content: ''; position: absolute; left: 50%; top: 1.4rem; width: 1px; height: 0.4rem; background: var(--line); }
+.cs-gantt-row { display: grid; gap: 0.4rem; margin: 0 0 1rem; }
+.cs-gantt-row > strong { font-size: 0.95rem; letter-spacing: -0.01em; }
+.cs-gantt-row > strong small { display: block; font-weight: 400; color: var(--muted); font-size: 0.8rem; }
+.cs-gantt-track { position: relative; height: 2.6rem; border-radius: 10px; background: var(--bg); }
+.cs-gantt-bar { position: absolute; top: 0; bottom: 0; left: calc(var(--s) * 1%); width: calc((var(--e) - var(--s)) * 1%); border-radius: 10px; display: flex; align-items: center; padding: 0 0.7rem; overflow: hidden; box-sizing: border-box; }
+.cs-gantt-bar em { font-style: normal; font-size: 0.8rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cs-gantt-bar.accent { background: var(--accent); color: #fff; }
+.cs-gantt-bar.soft { background: color-mix(in srgb, var(--accent) 22%, var(--bg)); color: var(--text); }
+.cs-gantt-bar.muted { background: color-mix(in srgb, var(--muted) 30%, var(--bg)); color: var(--text); }
+.cs-gantt-bar.dark { background: var(--text); color: var(--bg); }
+.cs-gantt-bar.open { border-radius: 10px 0 0 10px; -webkit-mask-image: linear-gradient(90deg, #000 75%, transparent); mask-image: linear-gradient(90deg, #000 75%, transparent); }
+.cs-gantt-bar.ghost { background: transparent; border: 2px dashed var(--muted); color: var(--muted); }
+@media (min-width: 760px) { .cs-gantt-row { grid-template-columns: 15rem 1fr; align-items: center; gap: 1rem; } .cs-gantt-axis { margin-left: 16rem; } }
+.prose .cs-gantt figcaption { margin-top: 0.5rem; }
+
+.cs-sprints ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.5rem; counter-reset: sprint; }
+@media (min-width: 760px) { .cs-sprints ol { grid-template-columns: repeat(5, 1fr); } }
+@media (min-width: 760px) { .cs-sprints li.two { grid-column: span 2; } }
+.prose .cs-sprints li { margin: 0; background: var(--surface); border-radius: 14px; padding: 0.85rem 0.8rem 0.9rem; border-top: 4px solid var(--accent); position: relative; }
+.cs-sprints li span { display: block; font-size: 0.72rem; font-weight: 600; color: var(--muted); letter-spacing: 0.02em; }
+.cs-sprints li strong { display: block; font-size: 0.95rem; line-height: 1.2; margin-top: 0.35rem; letter-spacing: -0.01em; }
+.cs-sprints li em { display: inline-flex; align-items: center; gap: 0.35rem; font-style: normal; font-size: 0.72rem; font-weight: 600; margin-top: 0.6rem; color: var(--text); }
+.cs-sprints li em::before, .cs-sprints .dot { content: ''; display: inline-block; width: 0.6rem; height: 0.6rem; border-radius: 50%; background: #2f6fde; vertical-align: middle; }
+
+.cs-cadence-grid { display: grid; grid-template-columns: minmax(6.5rem, auto) repeat(3, 1fr); gap: 0.4rem; align-items: stretch; background: var(--surface); border-radius: 20px; padding: 1.25rem; }
+.cs-cadence-grid .h { font-size: 0.78rem; font-weight: 600; color: var(--muted); text-align: center; }
+.cs-cadence-grid strong { font-size: 0.88rem; align-self: center; }
+.cs-cadence-grid .c { border-radius: 10px; padding: 0.7rem 0.5rem; text-align: center; font-size: 0.85rem; font-weight: 600; }
+.cs-cadence-grid .c.r { background: color-mix(in srgb, #2f6fde 16%, var(--bg)); }
+.cs-cadence-grid .c.a { background: var(--accent); color: #fff; }
+.cs-cadence-grid .c.u { background: var(--text); color: var(--bg); }
+.cs-cadence-grid .c.e { border: 1.5px dashed var(--line); }
+
+.prose .cs-small { max-width: 300px; margin: 2rem auto; }
+.cs-small img { box-shadow: 0 0 0 1px var(--line), 0 20px 50px rgb(0 0 0 / 0.08); }
+.prose .cs-annot figcaption b { display: inline-grid; place-items: center; width: 1.3rem; height: 1.3rem; border-radius: 50%; background: var(--accent); color: #fff; font-size: 0.72rem; margin-right: 0.2rem; }
+.cs-gantt-bar.out { overflow: visible; }
+.cs-gantt-bar.out em { position: absolute; left: calc(100% + 0.6rem); color: var(--text); overflow: visible; }
+.cs-gantt-bar.split { background: linear-gradient(90deg, color-mix(in srgb, var(--muted) 30%, var(--bg)) 0 61%, var(--accent) 61%); }
+@media (max-width: 759px) {
+  .cs-gantt-axis .mh { display: none; }
+  .cs-gantt-bar { padding: 0 0.5rem; }
+  .cs-gantt-bar em { white-space: normal; font-size: 0.72rem; line-height: 1.15; }
+}
+.cs-gantt-bar.out em { white-space: nowrap; }
