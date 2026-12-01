@@ -1,5 +1,5 @@
 ---
-import { Image } from 'astro:assets';
+import { Image, getImage } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import ProjectCard from '../components/ProjectCard.astro';
 import CaseStudyCard from '../components/CaseStudyCard.astro';
@@ -8,7 +8,10 @@ import ContactForm from '../components/ContactForm.astro';
 import { site } from '../data/site';
 import { getProjects } from '../lib/projects';
 import portrait from '../assets/portrait-hero.png';
+import portraitMobile from '../assets/portrait-mobile.png';
 
+const mobileShots = await Promise.all([320, 640].map((w) => getImage({ src: portraitMobile, width: w, format: 'webp' })));
+const mobileSrcset = mobileShots.map((img, i) => `${img.src} ${[320, 640][i]}w`).join(', ');
 const projects = await getProjects();
 const caseStudies = projects.filter((p) => p.data.depth === 'case-study');
 const byId = (id: string) => projects.find((p) => p.id === id)!;
@@ -18,7 +21,10 @@ const more = projects.filter((p) => p.data.depth !== 'case-study' && p.data.disc
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="photo">
-        <Image src={portrait} alt={`Portrait of ${site.name}`} widths={[480, 800, 1200]} sizes="(min-width: 900px) 45vw, 90vw" loading="eager" fetchpriority="high" />
+        <picture>
+          <source media="(max-width: 899px)" srcset={mobileSrcset} sizes="280px" width="640" height="640" />
+          <Image src={portrait} alt={`Portrait of ${site.name}`} widths={[480, 800, 1200]} sizes="(min-width: 900px) 45vw, 90vw" loading="eager" fetchpriority="high" />
+        </picture>
       </div>
       <div class="copy">
         <h1>
@@ -143,7 +149,12 @@ const more = projects.filter((p) => p.data.depth !== 'case-study' && p.data.disc
   .mark-word svg { position: absolute; left: -4%; right: -4%; width: 108%; bottom: -0.32em; height: 0.32em; color: var(--accent); }
   .lede { font-size: clamp(1.15rem, 1.9vw, 1.4rem); line-height: 1.5; color: var(--muted); max-width: 34ch; margin: 0 0 2.25rem; }
   .cta { display: flex; gap: 0.75rem; flex-wrap: wrap; }
-  @media (max-width: 899px) { .photo { max-width: 360px; } .copy { text-align: left; } }
+  @media (max-width: 899px) {
+    .photo { max-width: 280px; margin-top: 1rem; align-self: center; }
+    .photo :global(img) { aspect-ratio: 1; border-radius: 50%; }
+    :global([data-theme='dark']) .photo :global(img) { filter: none; }
+    .copy { text-align: left; }
+  }
   /* Cards break the hero photo above and the dark band below by 30px */
   .stats { padding-top: 0; padding-bottom: 0; position: relative; z-index: 2; }
   .stat-cards { list-style: none; margin: -30px 0 -30px; padding: 0; display: grid; gap: 1rem; position: relative; }
