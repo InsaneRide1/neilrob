@@ -11,6 +11,8 @@ const projects = defineCollection({
       summary: z.string(),
       // 'case-study' = long research + design write-up; 'project' = short write-up + gallery.
       depth: z.enum(['case-study', 'project']).default('project'),
+      // Eyebrow label for case studies, e.g. 'UX leadership case study'. Defaults to 'UX case study'.
+      caseStudyLabel: z.string().default('UX case study'),
       discipline: z.enum(['ux', 'print', 'illustration']),
       client: z.string().optional(),
       years: z.string(),

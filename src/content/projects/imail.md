@@ -9,7 +9,8 @@ years: 2025–2026
 role: UX design team lead
 team: UX design, UX writing, UI and research
 tags: [Team leadership, Research program, Roadmapping, Estimation]
-order: 0.8
+order: 0.25
+caseStudyLabel: UX leadership case study
 highlights:
   - { value: '< 1 month', label: 'To define the MVP, against six months or more' }
   - { value: '23', label: 'Discovery sessions with KUBRA staff and clients' }
