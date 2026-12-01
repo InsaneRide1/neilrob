@@ -55,4 +55,9 @@ export const testimonials = [
     name: 'Kristen Knight',
     role: 'VP Global Customer Experience & Loyalty, Nu Skin Enterprises',
   },
+  {
+    quote: "Neil is the best UX leader I've worked with at KUBRA. Whether the work involved real-time payments, mobile apps or mapping, he listened first and pushed for the best solution, not just the fastest one.",
+    name: 'Deny Mah',
+    role: 'Visual Design Team Lead, KUBRA',
+  },
 ];
