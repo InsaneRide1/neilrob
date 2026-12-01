@@ -6,14 +6,24 @@ export const testimonials = [
     role: 'Lead Product Manager, KUBRA',
   },
   {
-    quote: 'Neil led with empathy, coached the designers around him, and brought a plan with every concern.',
-    name: 'Jamel Singleton',
-    role: 'Head of Product Design, KUBRA',
+    quote: 'Neil is the complete package: from research through high-fidelity visual design.',
+    name: 'Bobby Davis',
+    role: 'Sr. UI Designer, Mayo Clinic',
   },
   {
     quote: 'Neil consistently valued user research and made sure his designers kept user needs in mind alongside business requirements. That is exactly the kind of leadership that produces strong, well-rounded work.',
     name: 'Chandrani Mishra, PhD',
     role: 'UX Research Team Lead, KUBRA',
+  },
+  {
+    quote: 'Neil led with empathy, coached the designers around him, and brought a plan with every concern.',
+    name: 'Jamel Singleton',
+    role: 'Head of Product Design, KUBRA',
+  },
+  {
+    quote: 'If you work with Neil, you will always get quality, and fresh, beautiful design.',
+    name: 'Kristen Knight',
+    role: 'VP Global Customer Experience & Loyalty, Nu Skin Enterprises',
   },
   {
     quote: 'A fantastic designer with a sharp eye for detail, and an incredible leader. Neil mentored our junior designers, helping them grow while keeping our design standards high.',
@@ -26,33 +36,23 @@ export const testimonials = [
     role: 'UX Writer, KUBRA',
   },
   {
-    quote: 'Neil is forward-thinking and always looks for ways to improve, not only himself but also his team, design processes and the products they work on.',
-    name: 'Shawna Kays',
-    role: 'Design Operations Specialist, KUBRA',
-  },
-  {
-    quote: 'Neil knows how to bring out the best in anyone he manages. He listens without judgment and gives constructive feedback that has consistently helped me improve as a designer and a team player.',
-    name: 'Maxine Yang',
-    role: 'Product Designer, KUBRA',
-  },
-  {
-    quote: 'Neil is the complete package: from research through high-fidelity visual design.',
-    name: 'Bobby Davis',
-    role: 'Sr. UI Designer, Mayo Clinic',
-  },
-  {
-    quote: 'If you work with Neil, you will always get quality, and fresh, beautiful design.',
-    name: 'Kristen Knight',
-    role: 'VP Global Customer Experience & Loyalty, Nu Skin Enterprises',
-  },
-  {
     quote: "Neil is one of the most talented artists/web designers I've ever had the pleasure of working with.",
     name: 'Dan Taggart',
     role: 'Consultant',
   },
   {
+    quote: 'Neil is forward-thinking and always looks for ways to improve, not only himself but also his team, design processes and the products they work on.',
+    name: 'Shawna Kays',
+    role: 'Design Operations Specialist, KUBRA',
+  },
+  {
     quote: 'Neil is the most talented interactive graphics and web designer I have ever worked with.',
     name: 'Deloy Hawes',
     role: 'Owner, Haws Mechanical',
+  },
+  {
+    quote: 'Neil knows how to bring out the best in anyone he manages. He listens without judgment and gives constructive feedback that has consistently helped me improve as a designer and a team player.',
+    name: 'Maxine Yang',
+    role: 'Product Designer, KUBRA',
   },
 ];
