@@ -4,7 +4,7 @@ import type { Project } from '../lib/projects';
 
 interface Props { project: Project; reverse?: boolean; headingLevel?: 'h2' | 'h3'; }
 const { project, reverse = false, headingLevel = 'h3' } = Astro.props;
-const { title, summary, client, years, cover, highlights } = project.data;
+const { title, summary, client, years, cover, highlights, caseStudyLabel } = project.data;
 const H = headingLevel;
 const href = `/projects/${project.id}/`;
 ---
@@ -13,7 +13,7 @@ const href = `/projects/${project.id}/`;
     {cover && <Image src={cover} alt="" widths={[600, 1000, 1400]} sizes="(min-width: 960px) 55vw, 100vw" />}
   </a>
   <div class="body">
-    <p class="eyebrow">UX case study{client && ` · ${client}`}{years !== 'TBD' && ` · ${years}`}</p>
+    <p class="eyebrow">{caseStudyLabel}{client && ` · ${client}`}{years !== 'TBD' && ` · ${years}`}</p>
     <H class="title"><a href={href}>{title}</a></H>
     <p class="summary">{summary}</p>
     {highlights.length > 0 && (
