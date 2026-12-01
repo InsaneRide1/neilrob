@@ -47,6 +47,8 @@ const projects = defineCollection({
             group: z.string().optional(),
             // Consecutive items marked small show as a row of small thumbnails that open larger on click.
             small: z.boolean().optional(),
+            // On the first item of a small row: how many rows the set should fill on wide screens.
+            rows: z.number().int().optional(),
             // Consecutive items marked row sit side by side in one full-width row, stacking on phones.
             row: z.boolean().optional(),
             // CSS object-position for cropped grid tiles, e.g. 'left center'.

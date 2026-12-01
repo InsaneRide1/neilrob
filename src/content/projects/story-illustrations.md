@@ -10,23 +10,34 @@ cover: ./images/story-illustrations/fallen-angel-sm.webp
 coverAlt: "Winged warrior in red flying with a sword"
 gallery:
   - src: ./images/story-illustrations/benefit1-1.webp
-    alt: "Illustration, image 1"
+    alt: "A customer books a service online and the provider gets a “You have a new job!” alert"
+    small: true
+    rows: 2
+    group: "Responsibid marketing illustrations for brochure, website and social leadgen"
   - src: ./images/story-illustrations/benefit2-1.webp
-    alt: "Illustration, image 2"
+    alt: "Window cleaner reading “Perfect, the house is booked for Thursday!” on his phone"
+    small: true
   - src: ./images/story-illustrations/benefit2maid-service-1.webp
-    alt: "Illustration, image 3"
+    alt: "Maid service worker with a vacuum getting a booking confirmation"
+    small: true
   - src: ./images/story-illustrations/benefit2pressure-wash-1.webp
-    alt: "Illustration, image 4"
+    alt: "Pressure washer getting a booking confirmation on his phone"
+    small: true
   - src: ./images/story-illustrations/hiw-1.webp
-    alt: "Illustration, image 5"
+    alt: "Service provider setting up his business profile at a computer"
+    small: true
   - src: ./images/story-illustrations/hiw-6.webp
-    alt: "Illustration, image 6"
+    alt: "Homeowner browsing a provider’s offer: “This looks really good!”"
+    small: true
   - src: ./images/story-illustrations/hiw-7.webp
-    alt: "Illustration, image 7"
+    alt: "Homeowner deciding to book: “They remembered me! I am going to book that right now.”"
+    small: true
   - src: ./images/story-illustrations/hiw-8.webp
-    alt: "Illustration, image 8"
+    alt: "Provider at the door, homeowner saying “Looks great to me, let’s go for it!”"
+    small: true
   - src: ./images/story-illustrations/hiw-9.webp
-    alt: "Illustration, image 9"
+    alt: "Window cleaner getting a new job alert for 423 Main St at 2:30 PM"
+    small: true
   - src: ./images/story-illustrations/everest-front.webp
     alt: "Illustration, image 10"
   - src: ./images/story-illustrations/everest-back.webp
@@ -57,4 +68,4 @@ gallery:
 
 Customer story illustrations showing how small businesses, such as maid services and pressure washing companies, benefit from the product, along with "how it works" sequences and a large-format Mars mission piece.
 
-> **To add:** role.
+> **Role:** Illustrator and designer

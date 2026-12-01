@@ -41,9 +41,12 @@ for (const g of gallery) {
   else blocks.push({ kind: 'single', item: g });
 }
 // Small thumbnail rows always fill evenly: pick column counts that divide the item count.
-const evenCols = (n: number) => {
+const evenCols = (items: G[]) => {
+  const n = items.length;
   const best = (max: number) => { for (let c = Math.min(n, max); c > 1; c--) if (n % c === 0) return c; return Math.min(n, max); };
-  return `--cols-sm:${best(4)};--cols-lg:${best(10)}`;
+  const lg = items[0].rows ? Math.ceil(n / items[0].rows) : best(10);
+  const ar = items[0].src ? `${items[0].src.width} / ${items[0].src.height}` : '3 / 4';
+  return `--cols-sm:${best(4)};--cols-lg:${lg};--ar:${ar}`;
 };
 const thumbGroups = d.galleryGroupStyle === 'thumb';
 const unit = thumbGroups ? 'photos' : 'pages';
@@ -102,13 +105,14 @@ const facts = [
               ))}
             </ul>
           ) : b.kind === 'small' ? (
-            <ul class="smalls" style={evenCols(b.items.length)}>
+            <>{b.items[0].group && <p class="smalls-label">{b.items[0].group}</p>}
+            <ul class="smalls" style={evenCols(b.items)}>
               {b.items.map((g) => (
                 <li><a href={g.full} class="zoom" data-caption={g.caption ?? ''} aria-label={`View larger: ${g.alt}`}>
                   <Image src={g.src!} alt={g.alt} widths={[240, 480]} sizes="160px" loading="lazy" />
                 </a></li>
               ))}
-            </ul>
+            </ul></>
           ) : b.kind === 'group' ? (
             <figure class:list={['stack', { thumb: thumbGroups }]}>
               {b.items[0].tags?.length ? <ul class="img-tags">{b.items[0].tags.map((t) => <li>{t}</li>)}</ul> : null}
@@ -251,9 +255,10 @@ const facts = [
   .g-row li { width: 100%; max-width: 420px; }
   @media (min-width: 640px) { .g-row { grid-template-columns: repeat(var(--n), 1fr); gap: clamp(0.75rem, 2vw, 1.5rem); } .g-row li { max-width: none; } }
   .gallery .g-row :global(img) { background: none; }
+  .smalls-label { grid-column: 1 / -1; margin: 0.5rem 0 -0.5rem; font-weight: 600; }
   .smalls { grid-column: 1 / -1; list-style: none; margin: 0 auto; padding: 0; width: 100%; max-width: calc(var(--cols-sm) * 150px); display: grid; grid-template-columns: repeat(var(--cols-sm), 1fr); gap: 0.75rem; }
   @media (min-width: 1000px) { .smalls { max-width: none; grid-template-columns: repeat(var(--cols-lg), 1fr); gap: 1rem; } }
-  .smalls .zoom { position: relative; display: block; aspect-ratio: 3 / 4; background: #fff; border-radius: var(--radius); box-shadow: 0 0 0 1px var(--line); transition: transform 0.25s, box-shadow 0.25s; overflow: hidden; }
+  .smalls .zoom { position: relative; display: block; aspect-ratio: var(--ar, 3 / 4); background: #fff; border-radius: var(--radius); box-shadow: 0 0 0 1px var(--line); transition: transform 0.25s, box-shadow 0.25s; overflow: hidden; }
   .smalls .zoom:hover { transform: translateY(-3px); box-shadow: 0 0 0 1px var(--line), 0 12px 28px rgb(0 0 0 / 0.12); }
   .gallery .smalls :global(img) { position: absolute; inset: 8%; width: 84%; height: 84%; object-fit: contain; border-radius: 0; background: none; }
   .banner.contain { position: relative; }
