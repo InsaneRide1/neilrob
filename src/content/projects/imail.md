@@ -29,8 +29,6 @@ coverPosition: 50% 30%
 > **Team:** UX design, UX writing, UI and research
 >
 > **Partners:** Product leadership, Service Delivery, Client Success and Engineering
->
-> **Timeline:** Discovery from October 2025, design sprints June 10 to November 20, 2026, development from July 8, 2026
 
 iMail is where KUBRA's clients design their printed bills and set up targeted messaging. DocWeb is the portal where they monitor and manage production jobs. Together they send 500 million mail pieces a year, for a company whose customer experience suite reaches more than 40% of households in the U.S. and Canada.
 
