@@ -135,10 +135,11 @@ We folded new requests into existing studies instead of adding more. UX Writing'
 I gave leadership two views of one plan: a dated delivery timeline they could commit to, and a sprint breakdown the team could run.
 
 <figure class="cs-gantt cs-wide" aria-label="MVP delivery timeline, October 2025 to December 2026">
-  <div class="cs-gantt-axis" aria-hidden="true"><span style="--p:0">Oct 2025</span><span style="--p:21.4" class="mh">Jan 2026</span><span style="--p:42.9">Apr</span><span style="--p:64.3">Jul</span><span style="--p:85.7">Oct</span><span style="--p:100">Dec</span></div>
-  <div class="cs-gantt-row"><strong>Foundational research and flow mapping</strong><div class="cs-gantt-track"><span class="cs-gantt-bar muted" style="--s:0;--e:59.3"><em>Interviews, flow mapping, early design exploration</em></span></div></div>
-  <div class="cs-gantt-row"><strong>UX, UX writing and UI</strong><div class="cs-gantt-track"><span class="cs-gantt-bar accent" style="--s:59.3;--e:97.5"><em>Jun 10 to Nov 20, 2026</em></span></div></div>
-  <div class="cs-gantt-row"><strong>Research</strong><div class="cs-gantt-track"><span class="cs-gantt-bar soft" style="--s:59.3;--e:97.5"><em>Usability tests and requirements</em></span></div></div>
+  <div class="cs-gantt-axis" aria-hidden="true"><span style="--p:0">Oct ’25</span><span style="--p:21.4">Jan ’26</span><span style="--p:42.9">Apr</span><span style="--p:64.3">Jul</span><span style="--p:85.7">Oct</span><span style="--p:100">Dec</span></div>
+  <div class="cs-gantt-row"><strong>Stakeholder audit evaluations</strong><div class="cs-gantt-track"><span class="cs-gantt-bar muted" style="--s:0;--e:28.6"><em>Oct to Jan</em></span></div></div>
+  <div class="cs-gantt-row"><strong>User interviews, service blueprint and flow mapping</strong><div class="cs-gantt-track"><span class="cs-gantt-bar muted" style="--s:42.9;--e:64.3"><em>Apr to Jun</em></span></div></div>
+  <div class="cs-gantt-row"><strong>UX, UX writing and UI</strong><div class="cs-gantt-track"><span class="cs-gantt-bar accent" style="--s:59.3;--e:97.5"><em>Jun 10 to Nov 20</em></span></div></div>
+  <div class="cs-gantt-row"><strong>Research</strong><div class="cs-gantt-track"><span class="cs-gantt-bar soft" style="--s:59.3;--e:97.5"><em>Usability tests</em></span></div></div>
   <div class="cs-gantt-row"><strong>Development and QA</strong><div class="cs-gantt-track"><span class="cs-gantt-bar dark open" style="--s:66;--e:100"><em>From Jul 8, 2026</em></span></div></div>
   <figcaption>The delivery timeline. Development started about a month into design sprints, instead of waiting for a full handoff.</figcaption>
 </figure>
