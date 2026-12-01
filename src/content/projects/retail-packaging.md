@@ -42,12 +42,16 @@ gallery:
     alt: "Retail packaging design, image 16"
   - src: ./images/retail-packaging/ef-275x300-1.webp
     alt: "Retail packaging design, image 17"
+    row: true
   - src: ./images/retail-packaging/hr10-275x300-1.webp
     alt: "Retail packaging design, image 18"
+    row: true
   - src: ./images/retail-packaging/jss-275x300-1.webp
     alt: "Retail packaging design, image 19"
+    row: true
   - src: ./images/retail-packaging/sc-275x300-1.webp
     alt: "Retail packaging design, image 20"
+    row: true
   - src: ./images/retail-packaging/5sauces.webp
     alt: "Retail packaging design, image 21"
   - src: ./images/retail-packaging/gourmetsalsa.webp
