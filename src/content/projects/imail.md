@@ -16,8 +16,8 @@ highlights:
   - { value: '70', label: 'Research-backed recommendations' }
   - { value: '10', label: 'Design sprints for nine MVP features' }
 cover: ./images/imail/hero.webp
-coverAlt: "Abstract view of the legacy DocWeb flow map: menu items branching into reports, setup tools and campaign managers"
-coverPosition: 50% 30%
+coverAlt: "A sample Riverside Utilities water and sewer bill rising from the bottom of a green background, with the legacy flow map faintly behind it"
+coverPosition: 50% 35%
 ---
 
 <p class="cs-kicker">Clients had access to a powerful mail tool, but it was so hard to use that KUBRA staff ran it for them. Leadership wanted it redesigned and self-serve, and nobody could say how big that job was. My job was to make it plannable.</p>
