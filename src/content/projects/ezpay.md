@@ -10,6 +10,7 @@ role: UX design team lead
 team: 2 UX designers
 tags: [Payments, Team leadership, Stakeholder alignment, Flow mapping]
 order: 0.75
+caseStudyLabel: UX leadership case study
 highlights:
   - { value: '40%+', label: 'Of U.S. and Canadian households reached by KUBRA’s customer experience suite' }
   - { value: '1', label: 'Page to pay a single bill: amount, method and date' }
