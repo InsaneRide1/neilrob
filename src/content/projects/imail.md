@@ -161,6 +161,11 @@ The redesign was staged into releasable pieces, in a build order set by the flow
   <figcaption><b class="dot r" aria-hidden="true"></b> Research milestone. Ten sprints in all, with design complete by November 20, 2026.</figcaption>
 </figure>
 
+<figure class="cs-wide cs-plan-img">
+  <a href="/case-studies/imail/sprint-plan.webp" class="zoom cs-zoom"><img src="/case-studies/imail/sprint-plan.webp" alt="The working sprint plan board: nine committed features across 10 sprints with UX, UX writing, UI and research markers, ending November 20, 2026, followed by two blocks of about 10 sprints each for MVP items needing research and open scope questions" width="1643" height="252" loading="lazy" /></a>
+  <figcaption>The working plan as shared with leadership: estimated sprints first, then the unknowns, kept separate and undated.</figcaption>
+</figure>
+
 Before committing any sprints, we settled where the product would sit in the platform, using the navigation study. iMail moved under Manage in BizHQ+, reached through seamless login.
 
 <figure class="cs-small">
