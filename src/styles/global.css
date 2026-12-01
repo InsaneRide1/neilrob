@@ -466,3 +466,4 @@ input, select, textarea, [id] { scroll-margin-top: 6rem; }
   .cs-gantt-bar em { white-space: normal; font-size: 0.72rem; line-height: 1.15; }
 }
 .cs-gantt-bar.out em { white-space: nowrap; }
+.cs-plan-img img { box-shadow: 0 0 0 1px var(--line); background: #fff; }

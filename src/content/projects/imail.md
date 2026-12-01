@@ -135,10 +135,11 @@ We folded new requests into existing studies instead of adding more. UX Writing'
 I gave leadership two views of one plan: a dated delivery timeline they could commit to, and a sprint breakdown the team could run.
 
 <figure class="cs-gantt cs-wide" aria-label="MVP delivery timeline, October 2025 to December 2026">
-  <div class="cs-gantt-axis" aria-hidden="true"><span style="--p:0">Oct 2025</span><span style="--p:21.4" class="mh">Jan 2026</span><span style="--p:42.9">Apr</span><span style="--p:64.3">Jul</span><span style="--p:85.7">Oct</span><span style="--p:100">Dec</span></div>
-  <div class="cs-gantt-row"><strong>Foundational research and flow mapping</strong><div class="cs-gantt-track"><span class="cs-gantt-bar muted" style="--s:0;--e:59.3"><em>Interviews, flow mapping, early design exploration</em></span></div></div>
-  <div class="cs-gantt-row"><strong>UX, UX writing and UI</strong><div class="cs-gantt-track"><span class="cs-gantt-bar accent" style="--s:59.3;--e:97.5"><em>Jun 10 to Nov 20, 2026</em></span></div></div>
-  <div class="cs-gantt-row"><strong>Research</strong><div class="cs-gantt-track"><span class="cs-gantt-bar soft" style="--s:59.3;--e:97.5"><em>Usability tests and requirements</em></span></div></div>
+  <div class="cs-gantt-axis" aria-hidden="true"><span style="--p:0">Oct ’25</span><span style="--p:21.4">Jan ’26</span><span style="--p:42.9">Apr</span><span style="--p:64.3">Jul</span><span style="--p:85.7">Oct</span><span style="--p:100">Dec</span></div>
+  <div class="cs-gantt-row"><strong>Stakeholder audit evaluations</strong><div class="cs-gantt-track"><span class="cs-gantt-bar muted" style="--s:0;--e:28.6"><em>Oct to Jan</em></span></div></div>
+  <div class="cs-gantt-row"><strong>User interviews, service blueprint and flow mapping</strong><div class="cs-gantt-track"><span class="cs-gantt-bar muted" style="--s:42.9;--e:64.3"><em>Apr to Jun</em></span></div></div>
+  <div class="cs-gantt-row"><strong>UX, UX writing and UI</strong><div class="cs-gantt-track"><span class="cs-gantt-bar accent" style="--s:59.3;--e:97.5"><em>Jun 10 to Nov 20</em></span></div></div>
+  <div class="cs-gantt-row"><strong>Research</strong><div class="cs-gantt-track"><span class="cs-gantt-bar soft" style="--s:59.3;--e:97.5"><em>Usability tests</em></span></div></div>
   <div class="cs-gantt-row"><strong>Development and QA</strong><div class="cs-gantt-track"><span class="cs-gantt-bar dark open" style="--s:66;--e:100"><em>From Jul 8, 2026</em></span></div></div>
   <figcaption>The delivery timeline. Development started about a month into design sprints, instead of waiting for a full handoff.</figcaption>
 </figure>
@@ -160,7 +161,12 @@ The redesign was staged into releasable pieces, in a build order set by the flow
   <figcaption><b class="dot r" aria-hidden="true"></b> Research milestone. Ten sprints in all, with design complete by November 20, 2026.</figcaption>
 </figure>
 
-Before committing any sprints, we settled where the product would sit in the platform, using the navigation study. iMail moved under Manage in BizHQ+, reached through seamless login.
+<figure class="cs-wide cs-plan-img">
+  <a href="/case-studies/imail/sprint-plan.webp" class="zoom cs-zoom"><img src="/case-studies/imail/sprint-plan.webp" alt="The working sprint plan board: nine committed features across 10 sprints with UX, UX writing, UI and research markers, ending November 20, 2026, followed by two blocks of about 10 sprints each for MVP items needing research and open scope questions" width="1643" height="252" loading="lazy" /></a>
+  <figcaption>The working plan as shared with leadership: estimated sprints first, then the unknowns, kept separate and undated.</figcaption>
+</figure>
+
+Before committing any sprints, we settled where the product would sit in the platform. The research showed that iMail's target users, the client teams who set up and manage their own communications, fit best alongside the client management tools inside BizHQ+. So iMail moved under Manage, reached through seamless login.
 
 <figure class="cs-small">
   <a href="/case-studies/imail/platform-menu.webp" class="zoom cs-zoom"><img src="/case-studies/imail/platform-menu.webp" alt="Wireframe of the BizHQ+ platform menu with Service, Manage, Report and Admin, with Manage selected" width="446" height="715" loading="lazy" /></a>
