@@ -35,7 +35,7 @@ const blocks: ({ kind: 'single'; item: G } | { kind: 'group'; name: string; item
 for (const g of gallery) {
   const last = blocks[blocks.length - 1];
   if (g.row) { if (last?.kind === 'row') last.items.push(g); else blocks.push({ kind: 'row', items: [g] }); }
-  else if (g.small) { if (last?.kind === 'small') last.items.push(g); else blocks.push({ kind: 'small', items: [g] }); }
+  else if (g.small) { if (last?.kind === 'small' && !g.group) last.items.push(g); else blocks.push({ kind: 'small', items: [g] }); }
   else if (g.group && last?.kind === 'group' && last.name === g.group) last.items.push(g);
   else if (g.group) blocks.push({ kind: 'group', name: g.group, items: [g] });
   else blocks.push({ kind: 'single', item: g });
@@ -46,7 +46,7 @@ const evenCols = (items: G[]) => {
   const best = (max: number) => { for (let c = Math.min(n, max); c > 1; c--) if (n % c === 0) return c; return Math.min(n, max); };
   const lg = items[0].rows ? Math.ceil(n / items[0].rows) : best(10);
   const ar = items[0].src ? `${items[0].src.width} / ${items[0].src.height}` : '3 / 4';
-  return `--cols-sm:${best(4)};--cols-lg:${lg};--ar:${ar}`;
+  return `--cols-sm:${n % best(4) ? Math.ceil(n / 2) : best(4)};--cols-lg:${lg};--ar:${ar}`;
 };
 const thumbGroups = d.galleryGroupStyle === 'thumb';
 const unit = thumbGroups ? 'photos' : 'pages';

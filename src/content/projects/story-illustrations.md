@@ -39,17 +39,24 @@ gallery:
     alt: "Window cleaner getting a new job alert for 423 Main St at 2:30 PM"
     small: true
   - src: ./images/story-illustrations/everest-front.webp
-    alt: "Illustration, image 10"
+    alt: "Everest Mission poster, front"
+    small: true
+    rows: 1
+    group: "Infusionsoft internal company illustrations"
   - src: ./images/story-illustrations/everest-back.webp
-    alt: "Illustration, image 11"
+    alt: "Everest Mission game plan, back"
+    small: true
   - src: ./images/story-illustrations/marsmission-front.webp
-    alt: "Illustration, image 12"
+    alt: "Mars Mission poster, front"
+    small: true
   - src: ./images/story-illustrations/marsmission-back.webp
-    alt: "Illustration, image 13"
+    alt: "Mars Mission Breakaway Goals 2018, back"
+    small: true
+  - src: ./images/story-illustrations/artboard-1.webp
+    alt: "Infusionsoft branded chargers and devices illustration"
+    small: true
   - src: ./images/story-illustrations/dream-lgprint-sm.webp
     alt: "Illustration, image 15"
-  - src: ./images/story-illustrations/artboard-1.webp
-    alt: "Illustration, image 16"
   - src: ./images/story-illustrations/warclanfront.webp
     alt: "Samurai demon driving a flaming hot rod"
   - src: ./images/story-illustrations/warclan.webp
