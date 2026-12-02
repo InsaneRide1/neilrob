@@ -42,12 +42,16 @@ gallery:
     alt: "Retail packaging design, image 16"
   - src: ./images/retail-packaging/ef-275x300-1.webp
     alt: "Retail packaging design, image 17"
+    row: true
   - src: ./images/retail-packaging/hr10-275x300-1.webp
     alt: "Retail packaging design, image 18"
+    row: true
   - src: ./images/retail-packaging/jss-275x300-1.webp
     alt: "Retail packaging design, image 19"
+    row: true
   - src: ./images/retail-packaging/sc-275x300-1.webp
     alt: "Retail packaging design, image 20"
+    row: true
   - src: ./images/retail-packaging/5sauces.webp
     alt: "Retail packaging design, image 21"
   - src: ./images/retail-packaging/gourmetsalsa.webp
@@ -60,22 +64,31 @@ gallery:
     alt: "Retail packaging design, image 25"
   - src: ./images/retail-packaging/ch16.webp
     alt: "Retail packaging design, image 26"
+    small: true
   - src: ./images/retail-packaging/ch32b.webp
     alt: "Retail packaging design, image 27"
+    small: true
   - src: ./images/retail-packaging/dp64a-scaled.webp
     alt: "Retail packaging design, image 28"
+    small: true
   - src: ./images/retail-packaging/go12b.webp
     alt: "Retail packaging design, image 29"
+    small: true
   - src: ./images/retail-packaging/jo12b.webp
     alt: "Retail packaging design, image 30"
+    small: true
   - src: ./images/retail-packaging/mv64a-scaled.webp
     alt: "Retail packaging design, image 31"
+    small: true
   - src: ./images/retail-packaging/pe16.webp
     alt: "Retail packaging design, image 32"
+    small: true
   - src: ./images/retail-packaging/pe32b.webp
     alt: "Retail packaging design, image 33"
+    small: true
   - src: ./images/retail-packaging/pg64a-scaled.webp
     alt: "Retail packaging design, image 34"
+    small: true
 ---
 
 Packaging and labels for consumer products that went on shelves at national retailers.

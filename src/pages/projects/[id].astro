@@ -31,13 +31,23 @@ const gallery = await Promise.all(
 );
 // Group consecutive items that share a `group` into one collage block.
 type G = (typeof gallery)[number];
-const blocks: ({ kind: 'single'; item: G } | { kind: 'group'; name: string; items: G[] })[] = [];
+const blocks: ({ kind: 'single'; item: G } | { kind: 'group'; name: string; items: G[] } | { kind: 'small'; items: G[] } | { kind: 'row'; items: G[] })[] = [];
 for (const g of gallery) {
   const last = blocks[blocks.length - 1];
-  if (g.group && last?.kind === 'group' && last.name === g.group) last.items.push(g);
+  if (g.row) { if (last?.kind === 'row') last.items.push(g); else blocks.push({ kind: 'row', items: [g] }); }
+  else if (g.small) { if (last?.kind === 'small' && !g.group) last.items.push(g); else blocks.push({ kind: 'small', items: [g] }); }
+  else if (g.group && last?.kind === 'group' && last.name === g.group) last.items.push(g);
   else if (g.group) blocks.push({ kind: 'group', name: g.group, items: [g] });
   else blocks.push({ kind: 'single', item: g });
 }
+// Small thumbnail rows always fill evenly: pick column counts that divide the item count.
+const evenCols = (items: G[]) => {
+  const n = items.length;
+  const best = (max: number) => { for (let c = Math.min(n, max); c > 1; c--) if (n % c === 0) return c; return Math.min(n, max); };
+  const lg = items[0].rows ? Math.ceil(n / items[0].rows) : best(10);
+  const ar = items[0].src ? `${items[0].src.width} / ${items[0].src.height}` : '3 / 4';
+  return `--cols-sm:${n % best(4) ? Math.ceil(n / 2) : best(4)};--cols-lg:${lg};--ar:${ar}`;
+};
 const thumbGroups = d.galleryGroupStyle === 'thumb';
 const unit = thumbGroups ? 'photos' : 'pages';
 // Overlapping collage slots (left, top, width, height in %) and which items fill them.
@@ -86,7 +96,24 @@ const facts = [
       <section class="wrap gallery-wrap" aria-labelledby="gallery-title">
         <h2 id="gallery-title" class="serif">{isCaseStudy ? 'Process and screens' : 'Gallery'}</h2>
         <div class:list={['gallery', { grid: d.galleryGrid, 'cols-2': d.galleryColumns === 2 }]}>
-          {blocks.map((b, bi) => b.kind === 'group' ? (
+          {blocks.map((b, bi) => b.kind === 'row' ? (
+            <ul class="g-row" style={`--n:${b.items.length}`}>
+              {b.items.map((g) => (
+                <li><a href={g.full} class="zoom" data-caption={g.caption ?? ''} aria-label={`View larger: ${g.alt}`}>
+                  <Image src={g.src!} alt={g.alt} widths={[400, 800]} sizes={`(min-width: 640px) ${Math.round(100 / b.items.length)}vw, 92vw`} loading="lazy" />
+                </a></li>
+              ))}
+            </ul>
+          ) : b.kind === 'small' ? (
+            <>{b.items[0].group && <p class="smalls-label">{b.items[0].group}</p>}
+            <ul class="smalls" style={evenCols(b.items)}>
+              {b.items.map((g) => (
+                <li><a href={g.full} class="zoom" data-caption={g.caption ?? ''} aria-label={`View larger: ${g.alt}`}>
+                  <Image src={g.src!} alt={g.alt} widths={[240, 480]} sizes="160px" loading="lazy" />
+                </a></li>
+              ))}
+            </ul></>
+          ) : b.kind === 'group' ? (
             <figure class:list={['stack', { thumb: thumbGroups }]}>
               {b.items[0].tags?.length ? <ul class="img-tags">{b.items[0].tags.map((t) => <li>{t}</li>)}</ul> : null}
               <button type="button" class="stack-open" data-stack={`stack-${bi}`} aria-label={`View all ${b.items.length} ${unit}: ${b.name}`}>
@@ -224,6 +251,16 @@ const facts = [
   .gallery { display: grid; gap: 1.5rem; align-items: start; }
   @media (min-width: 800px) { .gallery { grid-template-columns: 1fr 1fr; } }
   .gallery figure { margin: 0; }
+  .g-row { grid-column: 1 / -1; list-style: none; margin: 0; padding: 0; display: grid; gap: 1.25rem; grid-template-columns: 1fr; justify-items: center; }
+  .g-row li { width: 100%; max-width: 420px; }
+  @media (min-width: 640px) { .g-row { grid-template-columns: repeat(var(--n), 1fr); gap: clamp(0.75rem, 2vw, 1.5rem); } .g-row li { max-width: none; } }
+  .gallery .g-row :global(img) { background: none; }
+  .smalls-label { grid-column: 1 / -1; margin: 0.5rem 0 -0.5rem; font-weight: 600; }
+  .smalls { grid-column: 1 / -1; list-style: none; margin: 0 auto; padding: 0; width: 100%; max-width: calc(var(--cols-sm) * 150px); display: grid; grid-template-columns: repeat(var(--cols-sm), 1fr); gap: 0.75rem; }
+  @media (min-width: 1000px) { .smalls { max-width: none; grid-template-columns: repeat(var(--cols-lg), 1fr); gap: 1rem; } }
+  .smalls .zoom { position: relative; display: block; aspect-ratio: var(--ar, 3 / 4); background: #fff; border-radius: var(--radius); box-shadow: 0 0 0 1px var(--line); transition: transform 0.25s, box-shadow 0.25s; overflow: hidden; }
+  .smalls .zoom:hover { transform: translateY(-3px); box-shadow: 0 0 0 1px var(--line), 0 12px 28px rgb(0 0 0 / 0.12); }
+  .gallery .smalls :global(img) { position: absolute; inset: 8%; width: 84%; height: 84%; object-fit: contain; border-radius: 0; background: none; }
   .banner.contain { position: relative; }
   @media (max-width: 639px) { .banner.contain { aspect-ratio: 1 / 1; } }
   .banner.contain :global(img) { position: absolute; inset: 0; margin: auto; width: auto; height: auto; max-width: calc(100% - 3rem); max-height: calc(100% - 3rem); object-fit: contain; border-radius: 10px; box-shadow: 0 12px 40px rgb(0 0 0 / 0.25); }
