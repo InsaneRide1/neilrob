@@ -29,6 +29,13 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches)
         document.documentElement.classList.add('js-reveal');
     </script>
+    <!-- Google Tag Manager / Analytics -->
+    <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-NPBTCKBB"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
     <!-- Microsoft Clarity -->
     <script is:inline type="text/javascript">
       (function(c,l,a,r,i,t,y){
