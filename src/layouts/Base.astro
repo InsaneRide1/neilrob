@@ -29,6 +29,14 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches)
         document.documentElement.classList.add('js-reveal');
     </script>
+    <!-- Microsoft Clarity -->
+    <script is:inline type="text/javascript">
+      (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "znxr7h8rmy");
+    </script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
