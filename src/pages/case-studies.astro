@@ -38,5 +38,5 @@ const caseStudies = (await getProjects()).filter((p) => p.data.depth === 'case-s
   .jump span { color: var(--muted); margin-right: 0.5rem; font-variant-numeric: tabular-nums; }
   .list { display: flex; flex-direction: column; gap: clamp(4rem, 9vw, 7rem); padding-bottom: var(--space); }
   .item { border-top: 1px solid var(--line); padding-top: 1.5rem; }
-  .num { font-size: 0.85rem; font-weight: 600; color: var(--muted); margin: 0 0 2rem; font-variant-numeric: tabular-nums; }
+  .num { font-size: 0.85rem; font-weight: 600; color: var(--muted); margin: 0 0 calc(2rem + 60px); font-variant-numeric: tabular-nums; }
 </style>
