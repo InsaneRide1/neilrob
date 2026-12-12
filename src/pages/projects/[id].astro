@@ -65,13 +65,13 @@ const facts = [
 <Base title={d.title} description={d.summary}>
   <article>
     <header class="wrap head">
-      <a class="back" href={isCaseStudy ? '/case-studies/' : '/work/'}>← {isCaseStudy ? 'All case studies' : 'All work'}</a>
+      <a class="back" href={isCaseStudy ? '/case-studies/' : '/work/'}><span class="arr arr-left" aria-hidden="true">←</span> {isCaseStudy ? 'All case studies' : 'All work'}</a>
       {d.cover && <div class:list={['banner', { contain: d.coverFit === 'contain' }]}><Image src={d.cover} alt={d.coverAlt ?? ''} style={d.coverPosition ? `object-position:${d.coverPosition}` : undefined} widths={[800, 1400, 2000]} sizes="(min-width: 1200px) 1200px, 100vw" loading="eager" /></div>}
       <p class="eyebrow">{isCaseStudy ? `${d.caseStudyLabel} · ${readingMinutes(project.body)} min read` : disciplines[d.discipline]}</p>
       <h1>{d.title}</h1>
       <dl class="facts">
         {facts.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}
-        {d.link && <div><dt>Live</dt><dd><a href={d.link} target="_blank" rel="noopener">Visit ↗</a></dd></div>}
+        {d.link && <div><dt>Live</dt><dd><a href={d.link} target="_blank" rel="noopener">Visit <span class="arr arr-out" aria-hidden="true">↗</span></a></dd></div>}
       </dl>
       <div class="exec">
         <p class="eyebrow">{isCaseStudy ? 'Executive summary' : 'Overview'}</p>
@@ -124,10 +124,10 @@ const facts = [
                       const [l, t, w, h] = slots[si];
                       return <span class="s-tile" style={`left:${l}%;top:${t}%;width:${w}%;height:${h}%`}><Image src={g.src!} alt="" widths={[400, 800]} sizes="(min-width: 1000px) 30vw, 40vw" /></span>;
                     })}
-                <span class="stack-label">{b.name} · {b.items.length} {unit} <span aria-hidden="true">→</span></span>
+                <span class="stack-label">{b.name} · {b.items.length} {unit} <span class="arr arr-right" aria-hidden="true">→</span></span>
               </button>
               <dialog class="stack-viewer" id={`stack-${bi}`} aria-label={b.name}>
-                <div class="stack-head"><strong>{b.name}</strong><span>{b.items.length} {unit}</span><button type="button" class="vbtn s-close" aria-label="Close">✕</button></div>
+                <div class="stack-head"><strong>{b.name}</strong><span>{b.items.length} {unit}</span><button type="button" class="vbtn s-close" aria-label="Close"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div>
                 <div class="stack-list">
                   {b.items.map((g) => <Image src={g.src!} alt={g.alt} widths={[900, 1600]} sizes="(min-width: 1100px) 1000px, 92vw" loading="lazy" />)}
                 </div>
@@ -137,7 +137,7 @@ const facts = [
             <figure>
               {g.tags?.length ? <ul class="img-tags">{g.tags.map((t) => <li>{t}</li>)}</ul> : null}
               {g.video
-                ? <video src={g.video} autoplay muted loop playsinline aria-label={g.alt}></video>
+                ? <div class="vid"><video src={g.video} autoplay muted loop playsinline aria-label={g.alt}></video><button type="button" class="vid-toggle" aria-pressed="false" aria-label="Pause animation"><svg class="i-pause" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><svg class="i-play" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg></button></div>
                 : <a href={g.full} class="zoom" data-caption={g.caption ?? ''} aria-label={`View larger: ${g.alt}`}>
                     <Image src={g.src!} alt={g.alt} style={g.position ? `object-position:${g.position}` : undefined} widths={[500, 900]} sizes={d.galleryGrid ? '(min-width: 1000px) 33vw, (min-width: 640px) 50vw, 100vw' : '(min-width: 800px) 50vw, 100vw'} />
                   </a>}
@@ -169,7 +169,7 @@ const facts = [
     <>
       <a class="next wrap" href={`/projects/${next.id}/`}>
         <span class="eyebrow">Next project</span>
-        <span class="next-title">{next.data.title} →</span>
+        <span class="next-title">{next.data.title} <span class="arr arr-right" aria-hidden="true">→</span></span>
       </a>
       <ContactCta />
     </>
@@ -178,13 +178,25 @@ const facts = [
   <dialog class="viewer" aria-label="Image viewer">
     <img alt="" />
     <p class="viewer-caption"></p>
-    <button type="button" class="vbtn v-close" aria-label="Close">✕</button>
-    <button type="button" class="vbtn v-prev" aria-label="Previous image">←</button>
-    <button type="button" class="vbtn v-next" aria-label="Next image">→</button>
+    <button type="button" class="vbtn v-close" aria-label="Close"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+    <button type="button" class="vbtn v-prev" aria-label="Previous image"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></button>
+    <button type="button" class="vbtn v-next" aria-label="Next image"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
   </dialog>
 </Base>
 
 <script>
+  // Looping animations get a pause control (WCAG 2.2.2) and stay still for reduced-motion users.
+  const stillPref = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll<HTMLButtonElement>('.vid-toggle').forEach((btn) => {
+    const video = btn.previousElementSibling as HTMLVideoElement;
+    const set = (paused: boolean) => {
+      if (paused) video.pause(); else video.play().catch(() => {});
+      btn.setAttribute('aria-pressed', String(paused));
+      btn.setAttribute('aria-label', paused ? 'Play animation' : 'Pause animation');
+    };
+    if (stillPref) set(true);
+    btn.addEventListener('click', () => set(!video.paused));
+  });
   document.querySelectorAll<HTMLButtonElement>('.stack-open').forEach((btn) => {
     const dlg = document.getElementById(btn.dataset.stack!) as HTMLDialogElement | null;
     if (!dlg) return;
@@ -245,7 +257,7 @@ const facts = [
   /* Numbered section eyebrows on case studies */
   .with-toc .prose { counter-reset: sec; }
   .with-toc .prose :global(h2) { counter-increment: sec; }
-  .with-toc .prose :global(h2)::before { content: counter(sec, decimal-leading-zero); display: block; font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; color: var(--accent); margin-bottom: 0.75rem; }
+  .with-toc .prose :global(h2)::before { content: counter(sec, decimal-leading-zero); display: block; font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; color: var(--accent-ink); margin-bottom: 0.75rem; }
   .gallery-wrap { padding-bottom: var(--space); }
   .gallery-wrap h2 { font-size: clamp(2rem, 4vw, 3rem); margin: 0 0 2rem; }
   .gallery { display: grid; gap: 1.5rem; align-items: start; }
@@ -258,7 +270,7 @@ const facts = [
   .smalls-label { grid-column: 1 / -1; margin: 0.5rem 0 -0.5rem; font-weight: 600; }
   .smalls { grid-column: 1 / -1; list-style: none; margin: 0 auto; padding: 0; width: 100%; max-width: calc(var(--cols-sm) * 150px); display: grid; grid-template-columns: repeat(var(--cols-sm), 1fr); gap: 0.75rem; }
   @media (min-width: 1000px) { .smalls { max-width: none; grid-template-columns: repeat(var(--cols-lg), 1fr); gap: 1rem; } }
-  .smalls .zoom { position: relative; display: block; aspect-ratio: var(--ar, 3 / 4); background: #fff; border-radius: var(--radius); box-shadow: 0 0 0 1px var(--line); transition: transform 0.25s, box-shadow 0.25s; overflow: hidden; }
+  .smalls .zoom { position: relative; display: block; aspect-ratio: var(--ar, 3 / 4); background: #fff; border-radius: var(--radius); box-shadow: 0 0 0 1px var(--line); transition: transform var(--dur), box-shadow 0.25s; overflow: hidden; }
   .smalls .zoom:hover { transform: translateY(-3px); box-shadow: 0 0 0 1px var(--line), 0 12px 28px rgb(0 0 0 / 0.12); }
   .gallery .smalls :global(img) { position: absolute; inset: 8%; width: 84%; height: 84%; object-fit: contain; border-radius: 0; background: none; }
   .banner.contain { position: relative; }
@@ -270,7 +282,7 @@ const facts = [
   .gallery.grid figure { display: flex; flex-direction: column; }
   .gallery.grid .img-tags { flex: 1; align-content: flex-end; }
   .gallery.grid .zoom { aspect-ratio: 4 / 3; overflow: hidden; border-radius: var(--radius); background: var(--surface); }
-  .gallery.grid .zoom :global(img) { height: 100%; object-fit: cover; object-position: top center; border-radius: 0; transition: transform 0.5s cubic-bezier(.2,.7,.2,1); }
+  .gallery.grid .zoom :global(img) { height: 100%; object-fit: cover; object-position: top center; border-radius: 0; transition: transform var(--dur-slow) var(--ease-out); }
   .gallery.grid .zoom:hover :global(img) { transform: scale(1.03); }
   .img-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 0.7rem; padding: 0; list-style: none; }
   .img-tags li { border: 1px solid var(--line); background: var(--surface); color: var(--text); font-size: 0.8rem; font-weight: 500; line-height: 1; padding: 0.45rem 0.75rem; border-radius: 999px; }
@@ -285,7 +297,7 @@ const facts = [
   .stack-open:hover .s-tile { transform: translateY(-4px); }
   .stack.thumb { grid-column: auto; }
   .stack.thumb .stack-open { aspect-ratio: auto; overflow: hidden; border-radius: var(--radius); }
-  .stack.thumb .stack-open :global(img) { transition: transform 0.5s cubic-bezier(.2,.7,.2,1); }
+  .stack.thumb .stack-open :global(img) { transition: transform var(--dur-slow) var(--ease-out); }
   .stack.thumb .stack-open:hover :global(img) { transform: scale(1.03); }
   .stack.thumb .stack-label { right: 0.75rem; bottom: 0.75rem; font-size: 0.85rem; padding: 0.55rem 0.95rem; }
   .stack-open:hover .s-tile:nth-child(even) { transform: translateY(4px); }
@@ -302,7 +314,7 @@ const facts = [
   .thanks h2 { font-size: clamp(2.25rem, 5.5vw, 4rem); margin: 0 0 0.75rem; }
   .thanks p { font-size: 1.25rem; opacity: 0.75; margin: 0 0 2rem; }
   .thanks .button.primary { background: var(--bg); color: var(--text); border-color: var(--bg); }
-  .thanks .button.primary:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .thanks .button.primary:hover { background: var(--accent-fill); border-color: var(--accent-fill); color: var(--on-accent); }
   .related { padding-top: var(--space); padding-bottom: var(--space); }
   .next { display: block; padding-top: 3rem; padding-bottom: 4rem; border-top: 1px solid var(--line); text-decoration: none; }
   .next-title { display: block; font-size: clamp(2rem, 5vw, 3.5rem); font-weight: 650; letter-spacing: -0.035em; line-height: 1.05; }
@@ -311,8 +323,17 @@ const facts = [
   .viewer[open] { display: grid; place-items: center; grid-template-rows: 1fr auto; }
   .viewer img { max-width: 92vw; max-height: 82vh; object-fit: contain; border-radius: 8px; }
   .viewer-caption { color: #eee; margin: 0.75rem 0 1.5rem; text-align: center; padding: 0 1rem; }
-  .vbtn { position: fixed; background: rgb(255 255 255 / 0.12); color: #fff; border: 0; border-radius: 999px; width: 48px; height: 48px; font-size: 1.25rem; cursor: pointer; }
-  .vbtn:hover { background: rgb(255 255 255 / 0.25); }
+  .vbtn { position: fixed; background: #2b2b2b; color: #fff; border: 0; border-radius: 999px; width: 48px; height: 48px; font-size: 1.25rem; cursor: pointer; }
+  .vbtn { display: grid; place-items: center; transition: background var(--dur-fast); }
+  .vbtn:hover { background: #474747; }
+  .vbtn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+  .vid { position: relative; }
+  .vid video { display: block; width: 100%; }
+  .vid-toggle { position: absolute; right: 0.75rem; bottom: 0.75rem; width: 44px; height: 44px; border-radius: 999px; border: 0; display: grid; place-items: center; cursor: pointer; background: rgb(17 17 17 / 0.72); color: #fff; transition: background var(--dur-fast); }
+  .vid-toggle:hover { background: rgb(17 17 17 / 0.9); }
+  .vid-toggle:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 2px; }
+  .vid-toggle .i-play, .vid-toggle[aria-pressed='true'] .i-pause { display: none; }
+  .vid-toggle[aria-pressed='true'] .i-play { display: block; }
   .v-close { top: 1rem; right: 1rem; }
   .v-prev { left: 1rem; top: 50%; }
   .v-next { right: 1rem; top: 50%; }

@@ -11,7 +11,7 @@ import ContactForm from '../components/ContactForm.astro';
       <p class="muted">I usually reply within two business days.</p>
       <p class="direct">Prefer email? <a href={`mailto:${site.email}`}>{site.email}</a></p>
       <ul class="socials">
-        {site.socials.map((s) => <li><a href={s.url} target="_blank" rel="me noopener">{s.label} ↗</a></li>)}
+        {site.socials.map((s) => <li><a href={s.url} target="_blank" rel="me noopener">{s.label} <span class="arr arr-out" aria-hidden="true">↗</span></a></li>)}
       </ul>
     </div>
 

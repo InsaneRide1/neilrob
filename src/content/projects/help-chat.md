@@ -9,8 +9,8 @@ tags: [Research, Support, Conversational UI]
 order: 2
 highlights:
   - { value: '~50%', label: 'Fewer repeat-question calls' }
-  - { value: '15K–25K', label: 'Estimated monthly support calls after launch, down from 25K–30K' }
-  - { value: '+1–2', label: 'Point increase on a 5-star call rating (estimated)' }
+  - { value: '15K-25K', label: 'Estimated monthly support calls after launch, down from 25K-30K' }
+  - { value: '+1-2', label: 'Point increase on a 5-star call rating (estimated)' }
 cover: ./images/help-chat/flow.webp
 coverAlt: "Flow diagram of the help chat experience from greeting to agent hand-off"
 ---
@@ -22,7 +22,7 @@ coverAlt: "Flow diagram of the help chat experience from greeting to agent hand-
 Support calls were expensive, and many questions already had answers in the help center. Before AI chat tools existed, we set out to design a conversation-based chatbot that guided owners to those answers first, so support agents could focus on harder problems and recommend marketplace tools that helped owners grow.
 
 <ul class="stats-row cs-stats cs-wide">
-  <li><strong>25K–30K</strong><span>Support calls a month</span></li>
+  <li><strong>25K-30K</strong><span>Support calls a month</span></li>
   <li><strong>~50%</strong><span>Of calls were repeat questions</span></li>
   <li><strong>8</strong><span>Support team members interviewed</span></li>
   <li><strong>9</strong><span>Steps in the chat flow</span></li>
@@ -91,8 +91,8 @@ The chatbot answered common questions before they reached an agent. Owners who n
 
 <ul class="stats-row cs-stats cs-wide">
   <li><strong>~50%</strong><span>Fewer repeat-question calls</span></li>
-  <li><strong>15K–25K</strong><span>Estimated monthly calls, down from 25K–30K</span></li>
-  <li><strong>+1–2</strong><span>Point increase on a 5-star call rating (estimated)</span></li>
+  <li><strong>15K-25K</strong><span>Estimated monthly calls, down from 25K-30K</span></li>
+  <li><strong>+1-2</strong><span>Point increase on a 5-star call rating (estimated)</span></li>
 </ul>
 
 <div class="cs-insight">

@@ -13,7 +13,13 @@ const current = (href: string) =>
 <header class="header">
   <div class="wrap bar">
     <a href="/" class="brand" aria-label={`${site.name}, home`}>
-      <span class="mark" aria-hidden="true">N</span>
+      <span class="mark-wrap" aria-hidden="true">
+        <svg class="frame" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round">
+          <path d="M17.07 7H23.06M17.07 57H23.06M7 17.07V23.06M57 17.07V23.06M29.01 7H34.99M29.01 57H34.99M7 29.01V34.99M57 29.01V34.99M40.94 7H46.92M40.94 57H46.92M7 40.94V46.92M57 40.94V46.92" />
+          <circle cx="7" cy="7" r="5" /><circle cx="57" cy="7" r="5" /><circle cx="7" cy="57" r="5" /><circle cx="57" cy="57" r="5" />
+        </svg>
+        <span class="mark">N</span>
+      </span>
       <span class="name">{site.name}</span>
     </a>
     <nav aria-label="Main">
@@ -58,17 +64,20 @@ const current = (href: string) =>
   .header { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--bg) 85%, transparent);
     backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
   .bar { display: flex; align-items: center; justify-content: space-between; height: 4.5rem; }
-  .brand { display: flex; align-items: center; gap: 0.7rem; text-decoration: none; font-weight: 650; letter-spacing: -0.02em; }
-  .mark { width: 2.25rem; height: 2.25rem; border-radius: 10px; background: var(--text); color: var(--bg); display: grid; place-items: center; font-weight: 700; }
+  .brand { display: flex; align-items: center; gap: 0.55rem; text-decoration: none; font-weight: 650; letter-spacing: -0.02em; }
+  .mark-wrap { position: relative; display: grid; place-items: center; width: 2.8rem; height: 2.8rem; margin: 0 -0.175rem; }
+  .frame { position: absolute; inset: 0; width: 100%; height: 100%; color: var(--text); }
+  .frame circle { fill: var(--bg); }
+  .mark { width: 1.4rem; height: 1.4rem; border-radius: 3.5px; font-size: 0.7rem; background: var(--text); color: var(--bg); display: grid; place-items: center; font-weight: 700; }
   nav { display: flex; align-items: center; gap: 0.5rem; }
   .links { display: flex; list-style: none; margin: 0 0.75rem 0 0; padding: 0; gap: 0.25rem; }
   .links a { font-size: 0.95rem; font-weight: 500; color: var(--muted); padding: 0.5rem 0.8rem;
-    text-decoration: underline 2px transparent; text-underline-offset: 0.45em; transition: color 0.15s, text-decoration-color 0.15s; }
+    text-decoration: underline 2px transparent; text-underline-offset: 0.45em; transition: color var(--dur-fast), text-decoration-color var(--dur-fast); }
   .links a[aria-current='page'] { color: var(--text); text-decoration-color: var(--accent); }
-  .links a:hover { color: var(--accent); text-decoration-color: var(--accent); }
-  .mobile a:hover { color: var(--accent); }
+  .links a:hover { color: var(--accent-ink); text-decoration-color: var(--accent-ink); }
+  .mobile a:hover { color: var(--accent-ink); }
   .cta { text-decoration: none; font-size: 0.95rem; font-weight: 600; background: var(--text); color: var(--bg); padding: 0.55rem 1.1rem; border-radius: 999px; }
-  .cta:hover { background: var(--accent); color: #fff; }
+  .cta:hover { background: var(--accent-fill); color: var(--on-accent); }
   .theme, .menu { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 50%; border: 1px solid var(--line); background: none; color: var(--text); cursor: pointer; }
   .menu { display: none; }
   @media (max-width: 820px) {

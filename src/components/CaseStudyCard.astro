@@ -32,7 +32,7 @@ const href = `/projects/${project.id}/`;
     .cs.reverse .media { order: 2; }
   }
   .media { display: block; aspect-ratio: 1.58 / 1; border-radius: var(--radius); overflow: hidden; background: var(--surface); }
-  .media :global(img) { width: 100%; height: 100%; object-fit: cover; object-position: top center; transition: transform 0.8s cubic-bezier(.2,.7,.2,1); }
+  .media :global(img) { width: 100%; height: 100%; object-fit: cover; object-position: top center; transition: transform var(--dur-slow) var(--ease-out); }
   .cs:hover .media :global(img) { transform: scale(1.03); }
   .title { font-size: clamp(1.9rem, 3.5vw, 2.75rem); margin: 0 0 1rem; }
   .title a { text-decoration: none; }

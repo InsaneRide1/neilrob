@@ -5,7 +5,7 @@ outcome: Launched in 2024, it makes paying a single bill fast, and handles every
 depth: case-study
 discipline: ux
 client: KUBRA
-years: 2021–2026
+years: 2021-2026
 role: UX design team lead
 team: 2 UX designers
 tags: [Payments, Team leadership, Stakeholder alignment, Flow mapping]
@@ -34,9 +34,9 @@ coverPosition: 62% 45%
 EZ-PAY+ is built on KUBRA HQ, KUBRA's cloud-native platform, and is part of KUBRA's suite of customer experience solutions, which together reach more than 40% of households in the U.S. and Canada. At that scale, small friction in a payment flow adds up fast.
 
 <div class="cs-who cs-wide" aria-label="Who uses EZ-PAY+">
-  <div><span class="cs-who-icon" aria-hidden="true">⚡</span><strong>Utilities</strong><em>Monthly bills</em></div>
-  <div><span class="cs-who-icon" aria-hidden="true">🏛</span><strong>Government agencies</strong><em>Fines, permits, licenses</em></div>
-  <div><span class="cs-who-icon" aria-hidden="true">🛡</span><strong>Insurers</strong><em>Premiums</em></div>
+  <div><span class="cs-who-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg></span><strong>Utilities</strong><em>Monthly bills</em></div>
+  <div><span class="cs-who-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M10 18v-7M14 18v-7M18 18v-7M6 18v-7M3 22h18M3 11h18M12 2 3 7v1h18V7z"/></svg></span><strong>Government agencies</strong><em>Fines, permits, licenses</em></div>
+  <div><span class="cs-who-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg></span><strong>Insurers</strong><em>Premiums</em></div>
 </div>
 
 I didn't design the screens myself. I set design direction, planned and orchestrated the team's work, kept design on track for release milestones, and helped shape the product roadmap.
@@ -181,7 +181,7 @@ The redesign was more than a new interface. Here is what changed for customers, 
   <div class="cs-vs-head" role="row"><span role="columnheader"></span><span role="columnheader">Legacy EZ-PAY</span><span role="columnheader">EZ-PAY+</span></div>
   <div class="cs-vs-row" role="row"><strong role="rowheader">Paying</strong><span role="cell">Multi-page checkout, with a reload at every step</span><span role="cell">One page, with pop-ups for method and date</span></div>
   <div class="cs-vs-row" role="row"><strong role="rowheader">What you can pay</strong><span role="cell">Ongoing, account-based balances</span><span role="cell">Every obligation: bills, one-time invoices and fines, orders like permits, and open-amount donations, with or without an account</span></div>
-  <div class="cs-vs-row" role="row"><strong role="rowheader">How fast it posts</strong><span role="cell">Standard clearing, often 1–2 business days</span><span role="cell">Instant payments over FedNow and the RTP network</span></div>
+  <div class="cs-vs-row" role="row"><strong role="rowheader">How fast it posts</strong><span role="cell">Standard clearing, often 1 to 2 business days</span><span role="cell">Instant payments over FedNow and the RTP network</span></div>
   <div class="cs-vs-row" role="row"><strong role="rowheader">Ways to pay</strong><span role="cell">Card and bank account entry</span><span role="cell">One wallet for cards, bank accounts, cash, Apple Pay, Google Pay, PayPal and Venmo</span></div>
   <div class="cs-vs-row" role="row"><strong role="rowheader">Paying by phone</strong><span role="cell">Touch-tone phone menus</span><span role="cell">Natural-language phone menus, with card data tokenized and kept out of the contact center</span></div>
   <div class="cs-vs-row" role="row"><strong role="rowheader">Platform</strong><span role="cell">A single, monolithic web app</span><span role="cell">Cloud-native microservices on KUBRA HQ</span></div>

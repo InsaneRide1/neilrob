@@ -5,7 +5,7 @@ outcome: The MVP was defined in under a month instead of six or more, and a spec
 depth: case-study
 discipline: ux
 client: KUBRA
-years: 2025–2026
+years: 2025-2026
 role: UX design team lead
 team: UX design, UX writing, UI and research
 tags: [Team leadership, Research program, Roadmapping, Estimation]
@@ -148,15 +148,15 @@ The redesign was staged into releasable pieces, in a build order set by the flow
 
 <figure class="cs-sprints cs-wide" aria-label="Sprint plan: ten design sprints from June 10 to November 20, 2026">
   <ol>
-    <li class="r"><span>6/10–6/24</span><strong>Navigation</strong><em>Navigation study</em></li>
-    <li class="r"><span>6/24–7/8</span><strong>Onsert inventory</strong><em>Usability test</em></li>
-    <li><span>7/8–7/22</span><strong>Onsert campaigns</strong></li>
-    <li class="r"><span>7/22–8/5</span><strong>Insert inventory</strong><em>Usability test</em></li>
-    <li><span>8/5–8/19</span><strong>Insert campaigns</strong></li>
-    <li class="two"><span>8/19–9/16 · 2 sprints</span><strong>Message inventory</strong></li>
-    <li class="r"><span>9/16–9/30</span><strong>Image inventory</strong><em>Usability test</em></li>
-    <li><span>9/30–10/14</span><strong>Message campaigns</strong></li>
-    <li><span>10/14–10/28</span><strong>UI wrap-up</strong></li>
+    <li class="r"><span>6/10-6/24</span><strong>Navigation</strong><em>Navigation study</em></li>
+    <li class="r"><span>6/24-7/8</span><strong>Onsert inventory</strong><em>Usability test</em></li>
+    <li><span>7/8-7/22</span><strong>Onsert campaigns</strong></li>
+    <li class="r"><span>7/22-8/5</span><strong>Insert inventory</strong><em>Usability test</em></li>
+    <li><span>8/5-8/19</span><strong>Insert campaigns</strong></li>
+    <li class="two"><span>8/19-9/16 · 2 sprints</span><strong>Message inventory</strong></li>
+    <li class="r"><span>9/16-9/30</span><strong>Image inventory</strong><em>Usability test</em></li>
+    <li><span>9/30-10/14</span><strong>Message campaigns</strong></li>
+    <li><span>10/14-10/28</span><strong>UI wrap-up</strong></li>
   </ol>
   <figcaption><b class="dot r" aria-hidden="true"></b> Research milestone. Ten sprints in all, with design complete by November 20, 2026.</figcaption>
 </figure>

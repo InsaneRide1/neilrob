@@ -5,7 +5,7 @@ outcome: Real prepay customers scored the first design 58.5 on the System Usabil
 depth: case-study
 discipline: ux
 client: KUBRA
-years: 2018–2022
+years: 2018-2022
 role: Lead research and UX
 team: 5 people
 tags: [Research, Usability testing, Dashboard, Utilities]
@@ -161,7 +161,7 @@ I started desktop-first because the portal would sit inside each utility's websi
 
 ## Test 1 and 2: the score drops
 
-**Round 1** was an internal benchmark: 10 KUBRA employees, 12 timed tasks and a System Usability Scale (SUS) survey. It scored **80.25**, with 80–100% task success. Every payment method, pausing power and alert settings hit 100%. The weakest task was finding the account balance, at 80%.
+**Round 1** was an internal benchmark: 10 KUBRA employees, 12 timed tasks and a System Usability Scale (SUS) survey. It scored **80.25**, with 80 to 100% task success. Every payment method, pausing power and alert settings hit 100%. The weakest task was finding the account balance, at 80%.
 
 **Round 2** ran the same tasks with 8 real prepay customers. The score fell to **58.5**, below the industry average of 68.
 
@@ -255,7 +255,7 @@ Round 4 brought back the same customer group, plus a few new people, with a new 
 
 <ul class="stats-row cs-stats cs-wide">
   <li><strong>87.5</strong><span>SUS score, “excellent”, up from 58.5</span></li>
-  <li><strong>80–100%</strong><span>Task success across the set</span></li>
+  <li><strong>80-100%</strong><span>Task success across the set</span></li>
   <li><strong>87.5%</strong><span>Spotted the heat warning and changed alert settings</span></li>
   <li><strong>75%</strong><span>Power calculator, the weakest task and the next fix</span></li>
 </ul>

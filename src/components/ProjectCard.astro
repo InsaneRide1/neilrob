@@ -32,11 +32,11 @@ const hue = [18, 200, 140, 280, 40, 330][project.data.order % 6];
       var(--surface);
   }
   .large .media { aspect-ratio: 4 / 5; }
-  .media :global(img) { width: 100%; height: 100%; object-fit: cover; object-position: top center; transition: transform 0.6s cubic-bezier(.2,.7,.2,1); }
+  .media :global(img) { width: 100%; height: 100%; object-fit: cover; object-position: top center; transition: transform var(--dur-slow) var(--ease-out); }
   .card:hover .media :global(img), .card:hover .ph { transform: scale(1.04); }
   .ph {
     position: absolute; inset: 0; display: grid; place-items: center; text-align: center; padding: 1.5rem;
-    font-size: clamp(1.75rem, 3vw, 2.5rem); line-height: 1.05; color: rgb(255 255 255 / 0.92); transition: transform 0.6s cubic-bezier(.2,.7,.2,1);
+    font-size: clamp(1.75rem, 3vw, 2.5rem); line-height: 1.05; color: rgb(255 255 255 / 0.92); transition: transform var(--dur-slow) var(--ease-out);
   }
   .badge {
     position: absolute; left: 0.75rem; top: 0.75rem; font-size: 0.75rem; font-weight: 600;
@@ -45,7 +45,7 @@ const hue = [18, 200, 140, 280, 40, 330][project.data.order % 6];
   .kicker { margin: 1.1rem 0 0.35rem; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); }
   h3 { margin: 0; font-size: 1.25rem; font-weight: 650; letter-spacing: -0.02em; line-height: 1.25; }
   .large h3 { font-size: 1.6rem; }
-  .card:hover h3 { color: var(--accent); }
+  .card:hover h3 { color: var(--accent-ink); }
   .summary { margin: 0.4rem 0 0; color: var(--muted); }
   .years { margin: 0.4rem 0 0; font-size: 0.85rem; color: var(--muted); font-variant-numeric: tabular-nums; }
 </style>

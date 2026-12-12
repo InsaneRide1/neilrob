@@ -3,7 +3,7 @@ title: Web design archive
 summary: Fifteen years of websites and landing pages, from Hyperionbox client work to Infusionsoft marketing.
 discipline: ux
 client: Hyperionbox, Infusionsoft
-years: 2001–2018
+years: 2001-2018
 tags: [Web design, Landing pages]
 order: 6
 cover: ./images/web-archive/payments-hero.webp

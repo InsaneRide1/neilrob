@@ -55,7 +55,7 @@ const person = [
         <h1>Hi, I’m {site.name}</h1>
         <h2 class="subhead">A design leader who connects with people, then builds what they need.</h2>
         <p class="lede">For 25 years, I’ve grown design teams, mentored young leaders, raised a family and crafted experiences people love. It all started with people.</p>
-        <a class="button primary" href="#story">My story <span aria-hidden="true">↓</span></a>
+        <a class="button primary" href="#story">My story <span class="arr arr-down" aria-hidden="true">↓</span></a>
       </div>
       <div class="ov collage">
         {photos.map((p, i) => (
@@ -141,7 +141,7 @@ const person = [
   .hero { padding: clamp(2.5rem, 6vw, 5rem) 0 clamp(2rem, 5vw, 4rem); }
   .hero-grid { display: grid; gap: clamp(2.5rem, 5vw, 4rem); align-items: center; }
   @media (min-width: 960px) { .hero-grid { grid-template-columns: 1fr 1.1fr; } }
-  .eyebrow.accent { color: var(--accent); }
+  .eyebrow.accent { color: var(--accent-ink); }
   h1 { font-size: clamp(2.4rem, 5vw, 4rem); line-height: 1.04; letter-spacing: -0.035em; margin: 0 0 0.75rem; }
   .subhead { font-size: clamp(1.45rem, 2.6vw, 2.1rem); line-height: 1.2; letter-spacing: -0.02em; font-weight: 600; color: var(--muted); margin: 0 0 1.5rem; max-width: 24ch; }
   .lede { font-size: clamp(1.1rem, 1.7vw, 1.3rem); line-height: 1.55; color: var(--muted); max-width: 40ch; margin: 0 0 2rem; }
@@ -150,7 +150,7 @@ const person = [
   .ov .tile { position: absolute; border: clamp(4px, 0.8vw, 8px) solid var(--bg); border-radius: calc(var(--radius) + 4px); }
   .collage { aspect-ratio: 600 / 560; }
   .tile { margin: 0; border-radius: var(--radius); overflow: hidden; background: var(--surface); }
-  .tile :global(img) { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.5s ease; }
+  .tile :global(img) { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform var(--dur-slow) ease; }
   .tile:hover :global(img) { transform: scale(1.04); }
   .couple :global(img) { object-position: 50% 25%; }
   .moto :global(img) { object-position: 100% 40%; }

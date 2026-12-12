@@ -9,24 +9,25 @@ const topics = ['Full-time role', 'Freelance or contract project', 'Speaking or 
       <div class="field">
         <label for="name">Name</label>
         <input id="name" name="name" autocomplete="name" required />
-        <p class="error" id="name-error" hidden>Please enter your name.</p>
+        <p class="error" id="name-error" hidden>Enter your name so I know who I'm replying to.</p>
       </div>
       <div class="field">
         <label for="email">Email</label>
         <input id="email" name="email" type="email" autocomplete="email" required />
-        <p class="error" id="email-error" hidden>Please enter a valid email address.</p>
+        <p class="error" id="email-error" hidden>Enter an email address like name@example.com so I can reply.</p>
       </div>
-      <div class="field">
-        <label for="topic">What's it about? <span class="opt">Optional</span></label>
-        <select id="topic" name="topic">
-          <option value="">Choose one</option>
-          {topics.map((t) => <option>{t}</option>)}
-        </select>
-      </div>
+      <fieldset class="field topics">
+        <legend>What's it about? <span class="opt">Optional</span></legend>
+        <div class="chips">
+          {topics.map((t, i) => (
+            <label class="chip"><input type="radio" name="topic" value={t} id={i === 0 ? 'topic' : undefined} /><span>{t}</span></label>
+          ))}
+        </div>
+      </fieldset>
       <div class="field">
         <label for="message">Message</label>
         <textarea id="message" name="message" rows="6" required></textarea>
-        <p class="error" id="message-error" hidden>Please add a short message.</p>
+        <p class="error" id="message-error" hidden>Add a short message so I know how I can help.</p>
       </div>
       <!-- Spam trap: hidden from people, filled in by bots. -->
       <div class="hp" aria-hidden="true"><label>Leave this empty <input name="_gotcha" tabindex="-1" autocomplete="off" /></label></div>
@@ -89,15 +90,25 @@ const topics = ['Full-time role', 'Freelance or contract project', 'Speaking or 
   .field { display: flex; flex-direction: column; gap: 0.4rem; }
   label { font-weight: 600; font-size: 0.95rem; }
   .opt { font-weight: 400; color: var(--muted); font-size: 0.85rem; margin-left: 0.25rem; }
-  input, select, textarea {
+  input:not([type='radio']), textarea {
     font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line);
     border-radius: 12px; padding: 0.75rem 0.9rem; min-height: 48px; width: 100%;
   }
   textarea { resize: vertical; }
-  input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: transparent; }
-  [aria-invalid='true'] { border-color: #c4321a; }
-  .error { margin: 0; color: #c4321a; font-size: 0.875rem; }
-  :global([data-theme='dark']) .error { color: #ff8a6b; }
+  input:not([type='radio']):hover, textarea:hover { border-color: var(--muted); }
+  input:not([type='radio']):focus, textarea:focus { outline: 2px solid var(--accent-ink); outline-offset: 1px; border-color: transparent; }
+  [aria-invalid='true'] { border-color: var(--danger); }
+  .error { margin: 0; color: var(--danger); font-size: 0.875rem; }
+  .topics { border: 0; margin: 0; padding: 0; min-width: 0; }
+  legend { font-weight: 600; font-size: 0.95rem; padding: 0; margin-bottom: 0.4rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .chip { position: relative; font-weight: 500; }
+  .chip input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+  .chip span { display: inline-flex; align-items: center; min-height: 44px; padding: 0.5rem 1rem; border: 1px solid var(--line); border-radius: 999px; background: var(--bg); font-size: 0.95rem; transition: border-color var(--dur-fast), background var(--dur-fast), color var(--dur-fast); }
+  .chip:hover span { border-color: var(--muted); }
+  .chip input:focus-visible + span { outline: 2px solid var(--accent-ink); outline-offset: 2px; }
+  .chip input:checked + span { background: var(--text); color: var(--bg); border-color: var(--text); }
+  .form .button:disabled { opacity: 0.6; cursor: progress; transform: none; }
   .hp { position: absolute; left: -9999px; }
   .form .button { align-self: flex-start; cursor: pointer; font: inherit; font-weight: 600; }
   .status { margin: 0; min-height: 1.5em; }

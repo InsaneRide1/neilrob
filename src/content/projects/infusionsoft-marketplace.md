@@ -4,11 +4,11 @@ summary: Refocusing an app marketplace on business goals after testing showed th
 depth: case-study
 discipline: ux
 client: Infusionsoft
-years: 2013–2018
+years: 2013-2018
 tags: [Research, Marketplace, Web app]
 order: 1
 highlights:
-  - { value: '<1 week', label: 'To launch a first campaign, down from 2–4 weeks' }
+  - { value: '<1 week', label: 'To launch a first campaign, down from 2 to 4 weeks' }
   - { value: '~50%', label: 'Estimated increase in small business adoption' }
   - { value: '2x', label: 'Support teams recommending marketplace tools' }
 cover: ./images/infusionsoft-marketplace/marketplace-sketch-annotated.webp
@@ -23,7 +23,7 @@ Infusionsoft's marketplace connected small business owners with apps, integratio
 
 <ul class="stats-row cs-stats cs-wide">
   <li><strong>300+</strong><span>Integrations and ready-made campaigns to search</span></li>
-  <li><strong>2–4 wks</strong><span>Of support calls to launch a first campaign, if owners launched one at all</span></li>
+  <li><strong>2-4 wks</strong><span>Of support calls to launch a first campaign, if owners launched one at all</span></li>
   <li><strong>10</strong><span>Small business owners interviewed</span></li>
   <li><strong>7</strong><span>Usability test participants</span></li>
 </ul>
@@ -106,7 +106,7 @@ I moved from low to high fidelity in four steps, testing with owners along the w
 A goal-focused marketplace with plain-language search and goal categories. Every listing was tagged to a goal, so owners could browse by what they wanted to achieve.
 
 <ul class="stats-row cs-stats cs-wide">
-  <li><strong>&lt;1 week</strong><span>To launch a first campaign, down from 2–4 weeks</span></li>
+  <li><strong>&lt;1 week</strong><span>To launch a first campaign, down from 2 to 4 weeks</span></li>
   <li><strong>~50%</strong><span>Estimated increase in owners using marketplace tools</span></li>
   <li><strong>2x</strong><span>Support teams recommending marketplace tools</span></li>
 </ul>
